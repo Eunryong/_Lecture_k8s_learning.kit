@@ -21,10 +21,10 @@ kubectl get svc istio-ingressgateway -n istio-system
 kubectl apply -f ~/_Lecture_k8s_learning.kit/A/A.011/01.istio/samples/addons
 
 # basic command like below but I changed to LoadBalancer Thus...
-# istioctl dashboard kiali --address 192.168.1.20&
+# istioctl dashboard kiali --address 192.168.56.20&
 # actually istioctl dashboard kiali --address 0.0.0.0& << determine by ports 
 kubectl get svc -n istio-system 
-# 192.168.1.20:20001
+# 192.168.56.20:20001
 
 # run loadgenerator and check status on kiali's graph
 sh ~/_Lecture_k8s_learning.kit/A/A.011/01.istio/loadgenerator.sh

@@ -2,7 +2,7 @@
 
 # init kubernetes (w/ containerd) + # temp: v1.24.x gcr.io not in v1.24.17 only ubuntu issue (kuberentes-version)
 kubeadm init --token 123456.1234567890123456 --token-ttl 0 \
-             --pod-network-cidr=172.16.0.0/16 --apiserver-advertise-address=192.168.1.10 \
+             --pod-network-cidr=172.16.0.0/16 --apiserver-advertise-address=192.168.56.10 \
              --cri-socket=unix:///run/containerd/containerd.sock \
              --kubernetes-version=$1 
 
@@ -20,7 +20,7 @@ kubectl apply -f https://$raw_git/172.16_net_calico_v1.yaml
 # config metallb for LoadBalancer service > upgrade
 kubectl apply -f https://$raw_git/svc/metallb-0.10.2.yaml
 
-# create configmap for metallb (192.168.1.11 - 49) > upgrade
+# create configmap for metallb (192.168.56.11 - 49) > upgrade
 kubectl apply -f https://$raw_git/svc/metallb-l2config-xd.yaml
 
 # create secret for metallb 

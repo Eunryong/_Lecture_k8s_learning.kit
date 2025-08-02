@@ -7,8 +7,8 @@ else
     brew install sshpass
 fi
 
-# get kubeconfig from 192.168.1.10 (API Server) to current dir
-sshpass -p vagrant scp -o StrictHostKeyChecking=no root@192.168.1.10:/root/.kube/config kubeconfig
+# get kubeconfig from 192.168.56.10 (API Server) to current dir
+sshpass -p vagrant scp -o StrictHostKeyChecking=no root@192.168.56.10:/root/.kube/config kubeconfig
 
 # backup current context's config or create dummy
 if [[ ! -f "$HOME/.kube/config" ]]; then

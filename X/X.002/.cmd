@@ -60,7 +60,7 @@ k exec busybox -it -- /bin/sh
 wget clusterIP -O cl.index 
 
 k edit svc myapp
-wget 192.168.1.111:31292 -O np.index
+wget 192.168.56.111:31292 -O np.index
 
 
 # 3 B.13.003-4.Defining a Pod's Readiness and Liveness Probe

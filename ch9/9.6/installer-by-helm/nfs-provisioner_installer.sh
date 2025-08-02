@@ -4,6 +4,6 @@
 # default storageClass.name is nfs-client 
 
 helm install nfs-provisioner edu/nfs-subdir-external-provisioner \
-    --set nfs.server=192.168.1.10 \
+    --set nfs.server=192.168.56.10 \
     --set nfs.path=/nfs_shared/dynamic-vol \
     --set storageClass.name=managed-nfs-storage

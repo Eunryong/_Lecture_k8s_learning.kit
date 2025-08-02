@@ -17,8 +17,8 @@ ETCDCTL_API=3 etcdctl \
 --cert=/etc/kubernetes/pki/etcd/server.crt \
 --cacert=/etc/kubernetes/pki/etcd/ca.crt \
 --key=/etc/kubernetes/pki/etcd/server.key \
---initial-advertise-peer-urls=https://192.168.1.110:2380 \
---initial-cluster=bk8s-m=https://192.168.1.110:2380 \
+--initial-advertise-peer-urls=https://192.168.56.110:2380 \
+--initial-cluster=bk8s-m=https://192.168.56.110:2380 \
 --name=bk8s-m  \
 --data-dir=/var/lib/etcd_backup \
 snapshot restore /tmp/etcd.bck

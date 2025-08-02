@@ -1,7 +1,7 @@
 [root@m-k8s ~]# kubectl describe pod kube-apiserver-m-k8s -n kube-system | grep -i author -F4
     Command:
       kube-apiserver
-      --advertise-address=192.168.1.10
+      --advertise-address=192.168.56.10
       --allow-privileged=true
       --authorization-mode=Node,RBAC
       --client-ca-file=/etc/kubernetes/pki/ca.crt

@@ -32,11 +32,11 @@ EOF
 
 # Fixed Internal-IP  
 #if   [ $4 = 'M' ]; then
-#  echo -e "KUBELET_EXTRA_ARGS=--node-ip=192.168.1.10" >> /etc/default/kubelet 
+#  echo -e "KUBELET_EXTRA_ARGS=--node-ip=192.168.56.10" >> /etc/default/kubelet 
 #elif [ $4 = 'W' ]; then
 #  for (( i=1; i<=$1; i++  ))
 #  do 
-#    echo -e "KUBELET_EXTRA_ARGS=--node-ip=192.168.1.10$i" >> /etc/default/kubelet 
+#    echo -e "KUBELET_EXTRA_ARGS=--node-ip=192.168.56.10$i" >> /etc/default/kubelet 
 #  done
 #fi
 

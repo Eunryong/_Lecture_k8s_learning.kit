@@ -15,8 +15,8 @@ spec:
         app: static-ip
     spec:
       containers:
-      - name: chk-hn
-        image: sysnet4admin/chk-info
+        - name: chk-hn
+          image: sysnet4admin/chk-info
 ---
 apiVersion: v1
 kind: Service
@@ -30,4 +30,4 @@ spec:
       port: 80
       targetPort: 80
   type: LoadBalancer
-  loadBalancerIP: 192.168.1.21
+  loadBalancerIP: 192.168.56.21

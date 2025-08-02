@@ -32,15 +32,15 @@ echo 'complete -F __start_kubectl k' >> ~/.bashrc
 mkdir /root/.kube
 
 # copy hosts file by sshpass
-sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.1.$2:/etc/hosts /tmp/$2-hosts
-sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.1.$3:/etc/hosts /tmp/$3-hosts
-sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.1.$4:/etc/hosts /tmp/$4-hosts
+sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.56.$2:/etc/hosts /tmp/$2-hosts
+sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.56.$3:/etc/hosts /tmp/$3-hosts
+sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.56.$4:/etc/hosts /tmp/$4-hosts
 cat /tmp/$2-hosts >> /etc/hosts; cat /tmp/$3-hosts >> /etc/hosts; cat /tmp/$4-hosts >> /etc/hosts
 
 # copy kubeconfig by sshpass
-sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.1.$2:/root/.kube/config $va_k8s_cfg-$2
-sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.1.$3:/root/.kube/config $va_k8s_cfg-$3
-sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.1.$4:/root/.kube/config $va_k8s_cfg-$4
+sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.56.$2:/root/.kube/config $va_k8s_cfg-$2
+sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.56.$3:/root/.kube/config $va_k8s_cfg-$3
+sshpass -p 'vagrant' scp -o StrictHostKeyChecking=no root@192.168.56.$4:/root/.kube/config $va_k8s_cfg-$4
 
 # flatten .kube_config 
 export KUBECONFIG=$va_k8s_cfg-$2:$va_k8s_cfg-$3:$va_k8s_cfg-$4

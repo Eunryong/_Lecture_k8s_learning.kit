@@ -1,4 +1,4 @@
-# install console-k8s (192.168.1.241)
+# install console-k8s (192.168.56.241)
 vagrant up console-k8s
 
 # like bastion or vpn 

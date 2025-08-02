@@ -10,10 +10,10 @@ sleep 3
 # setup ansible hosts 
 cat <<EOF > /etc/ansible/hosts
 [Master]
-192.168.1.10
+192.168.56.10
 
 [Workers]
-192.168.1.[101:103]
+192.168.56.[101:103]
 EOF
 
 # ansible alias 

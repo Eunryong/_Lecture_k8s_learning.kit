@@ -9,7 +9,7 @@ bootstrapTokens:
   description: "default kubeadm bootstrap token"
   ttl: "0"
 localAPIEndpoint:
-  advertiseAddress: 192.168.1.$1
+  advertiseAddress: 192.168.56.$1
   bindPort: 6443
 ---
 apiVersion: kubeadm.k8s.io/v1beta3
@@ -21,7 +21,7 @@ EOF
 
 # Fixed Internal-IP  
 cat <<EOF > /etc/default/kubelet
-KUBELET_EXTRA_ARGS=--node-ip=192.168.1.$1
+KUBELET_EXTRA_ARGS=--node-ip=192.168.56.$1
 EOF
 
 # init kubernetes from --config due to clusterName

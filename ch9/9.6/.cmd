@@ -46,7 +46,7 @@ k get storageclasses.storage.k8s.io
 
 ~/_Lecture_k8s_learning.kit/ch9/9.6/installer-by-helm/nfs-provisioner_installer.sh
 helm install nfs-provisioner edu/nfs-subdir-external-provisioner \
-    --set nfs.server=192.168.1.10 \
+    --set nfs.server=192.168.56.10 \
     --set nfs.path=/nfs_shared/dynamic-vol \
     --set storageClass.name=managed-nfs-storage     
 

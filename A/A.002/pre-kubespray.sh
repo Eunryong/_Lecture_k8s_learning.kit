@@ -10,8 +10,8 @@ sudo mv kubespray /root
 # docker? it is not pre-requirement but if it is not exist, it will fail. 
 # TASK [download : download_container | Download image if required] 
 # <snipped>
-#fatal: [w1-k8s -> 192.168.1.11]: FAILED! => {"attempts": 4, "changed": false, "cmd": "/usr/bin/docker pull docker.io/calico/node:v3.7.3", "msg": "[Errno 2] 그런 파일이나 디렉터리가 없습니다", "rc": 2}
-#fatal: [w2-k8s -> 192.168.1.11]: FAILED! => {"attempts": 4, "changed": false, "cmd": "/usr/bin/docker pull docker.io/calico/node:v3.7.3", "msg": "[Errno 2] 그런 파일이나 디렉터리가 없습니다", "rc": 2}
+#fatal: [w1-k8s -> 192.168.56.11]: FAILED! => {"attempts": 4, "changed": false, "cmd": "/usr/bin/docker pull docker.io/calico/node:v3.7.3", "msg": "[Errno 2] 그런 파일이나 디렉터리가 없습니다", "rc": 2}
+#fatal: [w2-k8s -> 192.168.56.11]: FAILED! => {"attempts": 4, "changed": false, "cmd": "/usr/bin/docker pull docker.io/calico/node:v3.7.3", "msg": "[Errno 2] 그런 파일이나 디렉터리가 없습니다", "rc": 2}
 
 # remain legacy due to no issue so far 
 yum install docker -y
@@ -51,18 +51,18 @@ EOF
 # add ansible hosts file 
 cat <<EOF >  /root/ansible_hosts.ini
 [all]
-m11-k8s ansible_host=192.168.1.11 ip=192.168.1.11
-m12-k8s ansible_host=192.168.1.12 ip=192.168.1.12
-m13-k8s ansible_host=192.168.1.13 ip=192.168.1.13
-w101-k8s ansible_host=192.168.1.101 ip=192.168.1.101
-w102-k8s ansible_host=192.168.1.102 ip=192.168.1.102
-w103-k8s ansible_host=192.168.1.103 ip=192.168.1.103
-w104-k8s ansible_host=192.168.1.104 ip=192.168.1.104
-w105-k8s ansible_host=192.168.1.105 ip=192.168.1.105
-w106-k8s ansible_host=192.168.1.106 ip=192.168.1.106
-w107-k8s ansible_host=192.168.1.107 ip=192.168.1.107
-w108-k8s ansible_host=192.168.1.108 ip=192.168.1.108
-w109-k8s ansible_host=192.168.1.109 ip=192.168.1.109
+m11-k8s ansible_host=192.168.56.11 ip=192.168.56.11
+m12-k8s ansible_host=192.168.56.12 ip=192.168.56.12
+m13-k8s ansible_host=192.168.56.13 ip=192.168.56.13
+w101-k8s ansible_host=192.168.56.101 ip=192.168.56.101
+w102-k8s ansible_host=192.168.56.102 ip=192.168.56.102
+w103-k8s ansible_host=192.168.56.103 ip=192.168.56.103
+w104-k8s ansible_host=192.168.56.104 ip=192.168.56.104
+w105-k8s ansible_host=192.168.56.105 ip=192.168.56.105
+w106-k8s ansible_host=192.168.56.106 ip=192.168.56.106
+w107-k8s ansible_host=192.168.56.107 ip=192.168.56.107
+w108-k8s ansible_host=192.168.56.108 ip=192.168.56.108
+w109-k8s ansible_host=192.168.56.109 ip=192.168.56.109
 
 
 [etcd]

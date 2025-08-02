@@ -32,7 +32,7 @@ kubectl get --raw "/apis/custom.metrics.k8s.io/v1beta2/namespaces/default/pods/*
 k apply -f 5.hpa-custom-metrics.yaml 
 k get hpa 
 
-./6.curl-get.sh 192.168.1.12
+./6.curl-get.sh 192.168.56.12
 # from other terminal 
 watch kubectl get hpa,deploy
 

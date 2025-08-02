@@ -908,14 +908,22 @@ Bringing machine 'w3-k8s-1.24.9' up with 'virtualbox' provider...
 2023-06-21 13:14:53 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:14:53 [ INFO] Command not in installer, restoring original environment...
 2023-06-21 13:14:53 [DEBUG] Selecting on IO
-2023-06-21 13:14:55 [ INFO] info: [K
-[K2023-06-21 13:14:55 [ INFO] info: Progress: 30%
-Progress: 30%2023-06-21 13:14:57 [ INFO] info: [K
-[K2023-06-21 13:14:57 [ INFO] info: Progress: 50%
-Progress: 50%2023-06-21 13:14:58 [ INFO] info: [K
-[K2023-06-21 13:14:58 [ INFO] info: Progress: 70%
-Progress: 70%2023-06-21 13:14:59 [ INFO] info: [K
-[K2023-06-21 13:14:59 [ INFO] info: Progress: 90%
+2023-06-21 13:14:55 [ INFO] info: 
+[K
+
+[K2023-06-21 13:14:55 [ INFO] info: Progress: 30%
+Progress: 30%2023-06-21 13:14:57 [ INFO] info: 
+[K
+
+[K2023-06-21 13:14:57 [ INFO] info: Progress: 50%
+Progress: 50%2023-06-21 13:14:58 [ INFO] info: 
+[K
+
+[K2023-06-21 13:14:58 [ INFO] info: Progress: 70%
+Progress: 70%2023-06-21 13:14:59 [ INFO] info: 
+[K
+
+[K2023-06-21 13:14:59 [ INFO] info: Progress: 90%
 Progress: 90%2023-06-21 13:15:00 [DEBUG] Waiting for process to exit. Remaining to timeout: 31993
 2023-06-21 13:15:00 [DEBUG] Exit status: 0
 2023-06-21 13:15:00 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "vms"]
@@ -946,8 +954,10 @@ Progress: 90%2023-06-21 13:15:00 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:15:01 [DEBUG] Selecting on IO
 2023-06-21 13:15:01 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:15:01 [DEBUG] Exit status: 0
-2023-06-21 13:15:01 [ INFO] info: [K
-[K2023-06-21 13:15:01 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010aa78310>
+2023-06-21 13:15:01 [ INFO] info: 
+[K
+
+[K2023-06-21 13:15:01 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010aa78310>
 2023-06-21 13:15:01 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "showvminfo", "34344efe-293d-43ac-9581-982f6e10b387", "--machinereadable"]
 2023-06-21 13:15:01 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:15:01 [ INFO] Command not in installer, restoring original environment...
@@ -1549,8 +1559,8 @@ Progress: 90%2023-06-21 13:15:00 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:15:08 [ INFO] Determining network adapters required for high-level configuration...
 2023-06-21 13:15:08 [ INFO]  -- Slot 2: hostonly
 2023-06-21 13:15:08 [ INFO] Determining adapters and compiling network configuration...
-2023-06-21 13:15:08 [ INFO] Network slot 1. Type: nat.
-2023-06-21 13:15:08 [DEBUG] Normalized configuration: {:auto_config=>false, :adapter=>1}
+2023-06-21 13:15:08 [ INFO] Network slot 1. Type: nat.192.168.56.10
+2023-06-21 13:15:08 [DEBUG] Normalized configuration: {:auto_config=>192.168.56.10ter=>1}
 2023-06-21 13:15:08 [DEBUG] Adapter configuration: {:adapter=>1, :type=>:nat, :nic_type=>nil}
 2023-06-21 13:15:08 [ INFO] Network slot 2. Type: hostonly.
 2023-06-21 13:15:08 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "bridgedifs"]
@@ -1559,8 +1569,8 @@ Progress: 90%2023-06-21 13:15:00 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:15:08 [DEBUG] Selecting on IO
 2023-06-21 13:15:08 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:15:08 [DEBUG] Exit status: 0
-2023-06-21 13:15:08 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.1.1", :auto_config=>true, :ip=>"192.168.1.10", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
-2023-06-21 13:15:08 [ INFO] Searching for matching hostonly network: 192.168.1.10
+2023-06-21 13:15:08 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.56.1", :auto_config=>true, :ip=>"192.168.56.10", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
+2023-06-21 13:15:08 [ INFO] Searching for matching hostonly network: 192.168.56.10
 2023-06-21 13:15:08 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "hostonlyifs"]
 2023-06-21 13:15:08 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:15:08 [ INFO] Command not in installer, restoring original environment...
@@ -7654,7 +7664,7 @@ grep -w "127.0.${i}.1" /etc/hosts || {
 2023-06-21 13:15:56 [ INFO] info: ==> m-k8s-1.24.9: Configuring and enabling network interfaces...
 ==> m-k8s-1.24.9: Configuring and enabling network interfaces...
 2023-06-21 13:15:56 [DEBUG] Checking whether SSH is ready...
-2023-06-21 13:15:56 [DEBUG] Re-using SSH connection.
+2023-06-21 13:15:56 [DEBUG] Re-using SSH connection.192.168.56.10
 2023-06-21 13:15:56 [ INFO] SSH is ready!
 2023-06-21 13:15:56 [DEBUG] Re-using SSH connection.
 2023-06-21 13:15:56 [ INFO] Execute:  (sudo=false)
@@ -7664,7 +7674,7 @@ grep -w "127.0.${i}.1" /etc/hosts || {
 2023-06-21 13:15:56 [DEBUG] Checking in: centos
 2023-06-21 13:15:56 [DEBUG] Checking in: redhat
 2023-06-21 13:15:56 [DEBUG] Found cap: configure_networks in redhat
-2023-06-21 13:15:56 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: m-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.1.1", :ip=>"192.168.1.10", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
+2023-06-21 13:15:56 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: m-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.56.1", :ip=>"192.168.56.10", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
 2023-06-21 13:15:56 [DEBUG] Checking whether SSH is ready...
 2023-06-21 13:15:56 [DEBUG] Re-using SSH connection.
 2023-06-21 13:15:56 [ INFO] SSH is ready!
@@ -9764,9 +9774,9 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687320957-0' '/etc/sysconfig/network-scr
     m-k8s-1.24.9: [preflight] This might take a minute or two, depending on the speed of your internet connection
 2023-06-21 13:18:38 [ INFO] detail: [preflight] You can also perform this action in beforehand using 'kubeadm config images pull'
 2023-06-21 13:18:38 [ INFO] detail:     m-k8s-1.24.9: [preflight] You can also perform this action in beforehand using 'kubeadm config images pull'
-    m-k8s-1.24.9: [preflight] You can also perform this action in beforehand using 'kubeadm config images pull'
-2023-06-21 13:19:52 [ INFO] detail: [certs] Using certificateDir folder "/etc/kubernetes/pki"
-2023-06-21 13:19:52 [ INFO] detail:     m-k8s-1.24.9: [certs] Using certificateDir folder "/etc/kubernetes/pki"
+    m-k8s-1.24.9: [preflight] You can also perform this action in beforehand using 'kubeadm config images pull'192.168.56.10
+2023-06-21 13:19:52 [ INFO] detail: [certs] Using certificateDir folder "/etc/kubernetes/pki"192.168.56.10
+2023-06-21 13:19:52 [ INFO] detail:     m-k8s-1.24.9: [certs] Using certificateDir folder "/etc/kubernetes/pki"192.168.56.10
     m-k8s-1.24.9: [certs] Using certificateDir folder "/etc/kubernetes/pki"
 2023-06-21 13:19:52 [ INFO] detail: [certs] Generating "ca" certificate and key
 2023-06-21 13:19:52 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "ca" certificate and key
@@ -9774,33 +9784,33 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687320957-0' '/etc/sysconfig/network-scr
 2023-06-21 13:19:53 [ INFO] detail: [certs] Generating "apiserver" certificate and key
 2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "apiserver" certificate and key
     m-k8s-1.24.9: [certs] Generating "apiserver" certificate and key
-2023-06-21 13:19:53 [ INFO] detail: [certs] apiserver serving cert is signed for DNS names [kubernetes kubernetes.default kubernetes.default.svc kubernetes.default.svc.cluster.local m-k8s] and IPs [10.96.0.1 192.168.1.10]
-2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] apiserver serving cert is signed for DNS names [kubernetes kubernetes.default kubernetes.default.svc kubernetes.default.svc.cluster.local m-k8s] and IPs [10.96.0.1 192.168.1.10]
-    m-k8s-1.24.9: [certs] apiserver serving cert is signed for DNS names [kubernetes kubernetes.default kubernetes.default.svc kubernetes.default.svc.cluster.local m-k8s] and IPs [10.96.0.1 192.168.1.10]
+2023-06-21 13:19:53 [ INFO] detail: [certs] apiserver serving cert is signed for DNS names [kubernetes kubernetes.default kubernetes.default.svc kubernetes.default.svc.cluster.local m-k8s] and IPs [10.96.0.1 192.168.56.10]
+2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] apiserver serving cert is signed for DNS names [kubernetes kubernetes.default kubernetes.default.svc kubernetes.default.svc.cluster.local m-k8s] and IPs [10.96.0.1 192.168.56.10]
+    m-k8s-1.24.9: [certs] apiserver serving cert is signed for DNS names [kubernetes kubernetes.default kubernetes.default.svc kubernetes.default.svc.cluster.local m-k8s] and IPs [10.96.0.1 192.168.56.10]
 2023-06-21 13:19:53 [ INFO] detail: [certs] Generating "apiserver-kubelet-client" certificate and key
 2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "apiserver-kubelet-client" certificate and key
     m-k8s-1.24.9: [certs] Generating "apiserver-kubelet-client" certificate and key
 2023-06-21 13:19:53 [ INFO] detail: [certs] Generating "front-proxy-ca" certificate and key
 2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "front-proxy-ca" certificate and key
-    m-k8s-1.24.9: [certs] Generating "front-proxy-ca" certificate and key
-2023-06-21 13:19:53 [ INFO] detail: [certs] Generating "front-proxy-client" certificate and key
-2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "front-proxy-client" certificate and key
+    m-k8s-1.24.9: [certs] Generating "front-proxy-ca" certificate and key192.168.56.10
+2023-06-21 13:19:53 [ INFO] detail: [certs] Generating "front-proxy-client" certificate and key192.168.56.10
+2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "front-proxy-client" certific192.168.56.10
     m-k8s-1.24.9: [certs] Generating "front-proxy-client" certificate and key
 2023-06-21 13:19:53 [ INFO] detail: [certs] Generating "etcd/ca" certificate and key
 2023-06-21 13:19:53 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "etcd/ca" certificate and key
-    m-k8s-1.24.9: [certs] Generating "etcd/ca" certificate and key
-2023-06-21 13:19:54 [ INFO] detail: [certs] Generating "etcd/server" certificate and key
-2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "etcd/server" certificate and key
+    m-k8s-1.24.9: [certs] Generating "etcd/ca" certificate and key192.168.56.10
+2023-06-21 13:19:54 [ INFO] detail: [certs] Generating "etcd/server" certificate and key192.168.56.10
+2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "etcd/server" certificate a192.168.56.10
     m-k8s-1.24.9: [certs] Generating "etcd/server" certificate and key
-2023-06-21 13:19:54 [ INFO] detail: [certs] etcd/server serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.1.10 127.0.0.1 ::1]
-2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] etcd/server serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.1.10 127.0.0.1 ::1]
-    m-k8s-1.24.9: [certs] etcd/server serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.1.10 127.0.0.1 ::1]
+2023-06-21 13:19:54 [ INFO] detail: [certs] etcd/server serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.56.10 127.0.0.1 ::1]
+2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] etcd/server serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.56.10 127.0.0.1 ::1]
+    m-k8s-1.24.9: [certs] etcd/server serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.56.10 127.0.0.1 ::1]
 2023-06-21 13:19:54 [ INFO] detail: [certs] Generating "etcd/peer" certificate and key
 2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "etcd/peer" certificate and key
     m-k8s-1.24.9: [certs] Generating "etcd/peer" certificate and key
-2023-06-21 13:19:54 [ INFO] detail: [certs] etcd/peer serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.1.10 127.0.0.1 ::1]
-2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] etcd/peer serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.1.10 127.0.0.1 ::1]
-    m-k8s-1.24.9: [certs] etcd/peer serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.1.10 127.0.0.1 ::1]
+2023-06-21 13:19:54 [ INFO] detail: [certs] etcd/peer serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.56.10 127.0.0.1 ::1]
+2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] etcd/peer serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.56.10 127.0.0.1 ::1]
+    m-k8s-1.24.9: [certs] etcd/peer serving cert is signed for DNS names [localhost m-k8s] and IPs [192.168.56.10 127.0.0.1 ::1]
 2023-06-21 13:19:54 [ INFO] detail: [certs] Generating "etcd/healthcheck-client" certificate and key
 2023-06-21 13:19:54 [ INFO] detail:     m-k8s-1.24.9: [certs] Generating "etcd/healthcheck-client" certificate and key
     m-k8s-1.24.9: [certs] Generating "etcd/healthcheck-client" certificate and key
@@ -9947,9 +9957,9 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687320957-0' '/etc/sysconfig/network-scr
     m-k8s-1.24.9: Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
 2023-06-21 13:20:09 [ INFO] detail:   https://kubernetes.io/docs/concepts/cluster-administration/addons/
 2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9:   https://kubernetes.io/docs/concepts/cluster-administration/addons/
-    m-k8s-1.24.9:   https://kubernetes.io/docs/concepts/cluster-administration/addons/
-2023-06-21 13:20:09 [ INFO] detail: 
-2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9: 
+    m-k8s-1.24.9:   https://kubernetes.io/docs/co192.168.56.10er-administration/addons/
+2023-06-21 13:20:09 [ INFO] detail: 192.168.56.10
+2023-06-21 13:20:09 [ INFO] det192.168.56.108s-1.24.9: 
     m-k8s-1.24.9: 
 2023-06-21 13:20:09 [ INFO] detail: Then you can join any number of worker nodes by running the following on each as root:
 2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9: Then you can join any number of worker nodes by running the following on each as root:
@@ -9957,9 +9967,9 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687320957-0' '/etc/sysconfig/network-scr
 2023-06-21 13:20:09 [ INFO] detail: 
 2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9: 
     m-k8s-1.24.9: 
-2023-06-21 13:20:09 [ INFO] detail: kubeadm join 192.168.1.10:6443 --token 123456.1234567890123456 \
-2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9: kubeadm join 192.168.1.10:6443 --token 123456.1234567890123456 \
-    m-k8s-1.24.9: kubeadm join 192.168.1.10:6443 --token 123456.1234567890123456 \
+2023-06-21 13:20:09 [ INFO] detail: kubeadm join 192.168.56.10:6443 --token 123456.1234567890123456 \
+2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9: kubeadm join 192.168.56.10:6443 --token 123456.1234567890123456 \
+    m-k8s-1.24.9: kubeadm join 192.168.56.10:6443 --token 123456.1234567890123456 \
 2023-06-21 13:20:09 [ INFO] detail: 	--discovery-token-ca-cert-hash sha256:6da04f78392d1c5f7a5ba8e7afada6431fe12ce3042b74ef405db31fe9ff14f9
 2023-06-21 13:20:09 [ INFO] detail:     m-k8s-1.24.9: 	--discovery-token-ca-cert-hash sha256:6da04f78392d1c5f7a5ba8e7afada6431fe12ce3042b74ef405db31fe9ff14f9
     m-k8s-1.24.9: 	--discovery-token-ca-cert-hash sha256:6da04f78392d1c5f7a5ba8e7afada6431fe12ce3042b74ef405db31fe9ff14f9
@@ -10226,26 +10236,54 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687320957-0' '/etc/sysconfig/network-scr
 2023-06-21 13:20:30 [ INFO] detail:     m-k8s-1.24.9:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
     m-k8s-1.24.9:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
 2023-06-21 13:20:30 [DEBUG] stderr:                Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
 2023-06-21 13:20:30 [ INFO] detail:                                  Dload  Upload   Total   Spent    Left  Speed
 2023-06-21 13:20:30 [ INFO] detail:     m-k8s-1.24.9:                                  Dload  Upload   Total   Spent    Left  Speed
     m-k8s-1.24.9:                                  Dload  Upload   Total   Spent    Left  Speed
-2023-06-21 13:20:31 [DEBUG] stderr:   0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
-2023-06-21 13:20:31 [DEBUG] stderr:   0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+2023-06-21 13:20:31 [DEBUG] stderr: 
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+2023-06-21 13:20:31 [DEBUG] stderr: 
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
 
-2023-06-21 13:20:31 [ INFO] detail:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
-2023-06-21 13:20:31 [ INFO] detail:     m-k8s-1.24.9:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
-    m-k8s-1.24.9:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
-2023-06-21 13:20:32 [DEBUG] stderr:   0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
-2023-06-21 13:20:33 [DEBUG] stderr:  12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k
-2023-06-21 13:20:34 [DEBUG] stderr:  43 4470k   43 1929k    0 
+2023-06-21 13:20:31 [ INFO] detail: 
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+2023-06-21 13:20:31 [ INFO] detail:     m-k8s-1.24.9: 
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+    m-k8s-1.24.9: 
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+2023-06-21 13:20:32 [DEBUG] stderr: 
+  0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+2023-06-21 13:20:33 [DEBUG] stderr: 
+ 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k
+2023-06-21 13:20:34 [DEBUG] stderr: 
+ 43 4470k   43 1929k    0 
 2023-06-21 13:20:34 [DEBUG] stderr:     0   487k      0  0:00:0
 2023-06-21 13:20:34 [DEBUG] stderr: 9  0:00:03  0:00:06 1051k
-2023-06-21 13:20:35 [DEBUG] stderr: 100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
+2023-06-21 13:20:35 [DEBUG] stderr: 
+100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
 
-2023-06-21 13:20:35 [ INFO] detail:   0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k 43 4470k   43 1929k    0     0   487k      0  0:00:09  0:00:03  0:00:06 1051k100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
-2023-06-21 13:20:35 [ INFO] detail:     m-k8s-1.24.9:   0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k 43 4470k   43 1929k    0     0   487k      0  0:00:09  0:00:03  0:00:06 1051k100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
-    m-k8s-1.24.9:   0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k 43 4470k   43 1929k    0     0   487k      0  0:00:09  0:00:03  0:00:06 1051k100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
+2023-06-21 13:20:35 [ INFO] detail: 
+  0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+ 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k
+ 43 4470k   43 1929k    0     0   487k      0  0:00:09  0:00:03  0:00:06 1051k
+100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
+2023-06-21 13:20:35 [ INFO] detail:     m-k8s-1.24.9: 
+  0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+ 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k
+ 43 4470k   43 1929k    0     0   487k      0  0:00:09  0:00:03  0:00:06 1051k
+100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
+    m-k8s-1.24.9: 
+  0 4470k    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+ 12 4470k   12  543k    0     0   183k      0  0:00:24  0:00:02  0:00:22  649k
+ 43 4470k   43 1929k    0     0   487k      0  0:00:09  0:00:03  0:00:06 1051k
+100 4470k  100 4470k    0     0   941k      0  0:00:04  0:00:04 --:--:-- 1706k
 2023-06-21 13:20:35 [ INFO] detail: kustomize installed successfully
 2023-06-21 13:20:35 [ INFO] detail:     m-k8s-1.24.9: kustomize installed successfully
     m-k8s-1.24.9: kustomize installed successfully
@@ -10628,14 +10666,22 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687320957-0' '/etc/sysconfig/network-scr
 2023-06-21 13:20:47 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:20:47 [ INFO] Command not in installer, restoring original environment...
 2023-06-21 13:20:47 [DEBUG] Selecting on IO
-2023-06-21 13:20:49 [ INFO] info: [K
-[K2023-06-21 13:20:49 [ INFO] info: Progress: 30%
-Progress: 30%2023-06-21 13:20:51 [ INFO] info: [K
-[K2023-06-21 13:20:51 [ INFO] info: Progress: 50%
-Progress: 50%2023-06-21 13:20:52 [ INFO] info: [K
-[K2023-06-21 13:20:52 [ INFO] info: Progress: 70%
-Progress: 70%2023-06-21 13:20:54 [ INFO] info: [K
-[K2023-06-21 13:20:54 [ INFO] info: Progress: 90%
+2023-06-21 13:20:49 [ INFO] info: 
+[K
+
+[K2023-06-21 13:20:49 [ INFO] info: Progress: 30%
+Progress: 30%2023-06-21 13:20:51 [ INFO] info: 
+[K
+
+[K2023-06-21 13:20:51 [ INFO] info: Progress: 50%
+Progress: 50%2023-06-21 13:20:52 [ INFO] info: 
+[K
+
+[K2023-06-21 13:20:52 [ INFO] info: Progress: 70%
+Progress: 70%2023-06-21 13:20:54 [ INFO] info: 
+[K
+
+[K2023-06-21 13:20:54 [ INFO] info: Progress: 90%
 Progress: 90%2023-06-21 13:20:55 [DEBUG] Waiting for process to exit. Remaining to timeout: 31992
 2023-06-21 13:20:55 [DEBUG] Exit status: 0
 2023-06-21 13:20:55 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "vms"]
@@ -10666,8 +10712,10 @@ Progress: 90%2023-06-21 13:20:55 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:20:56 [DEBUG] Selecting on IO
 2023-06-21 13:20:56 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:20:56 [DEBUG] Exit status: 0
-2023-06-21 13:20:56 [ INFO] info: [K
-[K2023-06-21 13:20:56 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010b4d8e40>
+2023-06-21 13:20:56 [ INFO] info: 
+[K
+
+[K2023-06-21 13:20:56 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010b4d8e40>
 2023-06-21 13:20:56 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "showvminfo", "e1e8c6d5-a93a-45ce-bae1-7ea97a4e0984", "--machinereadable"]
 2023-06-21 13:20:56 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:20:56 [ INFO] Command not in installer, restoring original environment...
@@ -11227,8 +11275,8 @@ Progress: 90%2023-06-21 13:20:55 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:21:03 [ INFO] Acquired process lock: dotlock
 2023-06-21 13:21:03 [ INFO] Released process lock: dotlock
 2023-06-21 13:21:03 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::PrepareNFSValidIds:0x000000010b2d8d48>
-2023-06-21 13:21:03 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "vms"]
-2023-06-21 13:21:03 [DEBUG] Command not in installer, not touching env vars.
+2023-06-21 13:21:03 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "vms"]192.168.56.10
+2023-06-21 13:21:03 [DEBUG] Command not in installer, not touching en192.168.56.10
 2023-06-21 13:21:03 [ INFO] Command not in installer, restoring original environment...
 2023-06-21 13:21:03 [DEBUG] Selecting on IO
 2023-06-21 13:21:03 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
@@ -11275,8 +11323,8 @@ Progress: 90%2023-06-21 13:20:55 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:21:03 [DEBUG] Selecting on IO
 2023-06-21 13:21:03 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:21:03 [DEBUG] Exit status: 0
-2023-06-21 13:21:03 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.1.1", :auto_config=>true, :ip=>"192.168.1.101", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
-2023-06-21 13:21:03 [ INFO] Searching for matching hostonly network: 192.168.1.101
+2023-06-21 13:21:03 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.56.1", :auto_config=>true, :ip=>"192.168.56.101", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
+2023-06-21 13:21:03 [ INFO] Searching for matching hostonly network: 192.168.56.101
 2023-06-21 13:21:03 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "hostonlyifs"]
 2023-06-21 13:21:03 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:21:03 [ INFO] Command not in installer, restoring original environment...
@@ -17401,7 +17449,7 @@ echo 'w1-k8s' > /etc/hostname
 2023-06-21 13:22:08 [DEBUG] Re-using SSH connection.
 2023-06-21 13:22:08 [ INFO] Execute: ps -o comm= 1 | grep systemd (sudo=true)
 2023-06-21 13:22:09 [DEBUG] stderr: 41e57d38-b4f7-4e46-9c38-13873d338b86-vagrant-ssh
-2023-06-21 13:22:09 [DEBUG] Exit status: 0
+2023-06-21 13:22:09 [DEBUG] Exit status: 0192.168.56.10
 2023-06-21 13:22:09 [DEBUG] Re-using SSH connection.
 2023-06-21 13:22:09 [ INFO] Execute: systemctl -q is-active systemd-networkd.service (sudo=true)
 2023-06-21 13:22:10 [DEBUG] stderr: 41e57d38-b4f7-4e46-9c38-13873d338b86-vagrant-ssh
@@ -17449,7 +17497,7 @@ grep -w "127.0.${i}.1" /etc/hosts || {
 2023-06-21 13:22:13 [DEBUG] Checking in: centos
 2023-06-21 13:22:13 [DEBUG] Checking in: redhat
 2023-06-21 13:22:13 [DEBUG] Found cap: configure_networks in redhat
-2023-06-21 13:22:13 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: w1-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.1.1", :ip=>"192.168.1.101", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
+2023-06-21 13:22:13 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: w1-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.56.1", :ip=>"192.168.56.101", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
 2023-06-21 13:22:13 [DEBUG] Checking whether SSH is ready...
 2023-06-21 13:22:13 [DEBUG] Re-using SSH connection.
 2023-06-21 13:22:13 [ INFO] SSH is ready!
@@ -19688,14 +19736,22 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687321341-0' '/etc/sysconfig/network-scr
 2023-06-21 13:24:58 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:24:58 [ INFO] Command not in installer, restoring original environment...
 2023-06-21 13:24:58 [DEBUG] Selecting on IO
-2023-06-21 13:24:59 [ INFO] info: [K
-[K2023-06-21 13:24:59 [ INFO] info: Progress: 30%
-Progress: 30%2023-06-21 13:25:01 [ INFO] info: [K
-[K2023-06-21 13:25:01 [ INFO] info: Progress: 50%
-Progress: 50%2023-06-21 13:25:02 [ INFO] info: [K
-[K2023-06-21 13:25:02 [ INFO] info: Progress: 70%
-Progress: 70%2023-06-21 13:25:04 [ INFO] info: [K
-[K2023-06-21 13:25:04 [ INFO] info: Progress: 90%
+2023-06-21 13:24:59 [ INFO] info: 
+[K
+
+[K2023-06-21 13:24:59 [ INFO] info: Progress: 30%
+Progress: 30%2023-06-21 13:25:01 [ INFO] info: 
+[K
+
+[K2023-06-21 13:25:01 [ INFO] info: Progress: 50%
+Progress: 50%2023-06-21 13:25:02 [ INFO] info: 
+[K
+
+[K2023-06-21 13:25:02 [ INFO] info: Progress: 70%
+Progress: 70%2023-06-21 13:25:04 [ INFO] info: 
+[K
+
+[K2023-06-21 13:25:04 [ INFO] info: Progress: 90%
 Progress: 90%2023-06-21 13:25:05 [DEBUG] Waiting for process to exit. Remaining to timeout: 31993
 2023-06-21 13:25:05 [DEBUG] Exit status: 0
 2023-06-21 13:25:05 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "vms"]
@@ -19726,8 +19782,10 @@ Progress: 90%2023-06-21 13:25:05 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:25:06 [DEBUG] Selecting on IO
 2023-06-21 13:25:06 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:25:06 [DEBUG] Exit status: 0
-2023-06-21 13:25:06 [ INFO] info: [K
-[K2023-06-21 13:25:06 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010b48bd20>
+2023-06-21 13:25:06 [ INFO] info: 
+[K
+
+[K2023-06-21 13:25:06 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010b48bd20>
 2023-06-21 13:25:06 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "showvminfo", "ae32fa8d-1bff-4cfa-befd-e62f2b1e0f94", "--machinereadable"]
 2023-06-21 13:25:06 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:25:06 [ INFO] Command not in installer, restoring original environment...
@@ -20285,8 +20343,8 @@ Progress: 90%2023-06-21 13:25:05 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:25:13 [DEBUG] Attempting to acquire process-lock: dotlock
 2023-06-21 13:25:13 [ INFO] Acquired process lock: dotlock
 2023-06-21 13:25:13 [ INFO] Released process lock: dotlock
-2023-06-21 13:25:13 [ INFO] Acquired process lock: fpcollision
-2023-06-21 13:25:13 [ INFO] Detecting any forwarded port collisions...
+2023-06-21 13:25:13 [ INFO] Acquired process lock: fpcollision192.168.56.10
+2023-06-21 13:25:13 [ INFO] Detecting any forwarded port collisions..192.168.56.10
 2023-06-21 13:25:13 [DEBUG] Extra in use: {60010=>#<Set: {"*"}>, 60101=>#<Set: {"*"}>}
 2023-06-21 13:25:13 [DEBUG] Remap: {}
 2023-06-21 13:25:13 [DEBUG] Repair: true
@@ -20343,8 +20401,8 @@ Progress: 90%2023-06-21 13:25:05 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:25:13 [DEBUG] Selecting on IO
 2023-06-21 13:25:13 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:25:13 [DEBUG] Exit status: 0
-2023-06-21 13:25:13 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.1.1", :auto_config=>true, :ip=>"192.168.1.102", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
-2023-06-21 13:25:13 [ INFO] Searching for matching hostonly network: 192.168.1.102
+2023-06-21 13:25:13 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.56.1", :auto_config=>true, :ip=>"192.168.56.102", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
+2023-06-21 13:25:13 [ INFO] Searching for matching hostonly network: 192.168.56.102
 2023-06-21 13:25:13 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "hostonlyifs"]
 2023-06-21 13:25:13 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:25:13 [ INFO] Command not in installer, restoring original environment...
@@ -25570,7 +25628,7 @@ echo 'w2-k8s' > /etc/hostname
 2023-06-21 13:26:00 [DEBUG] stderr: 41e57d38-b4f7-4e46-9c38-13873d338b86-vagrant-ssh
 2023-06-21 13:26:00 [DEBUG] Exit status: 0
 2023-06-21 13:26:00 [DEBUG] Re-using SSH connection.
-2023-06-21 13:26:00 [ INFO] Execute: command -v hostnamectl && hostnamectl (sudo=false)
+2023-06-21 13:26:00 [ INFO] Execute: command -v hostnamectl && hostnamectl (sudo=false)192.168.56.10
 2023-06-21 13:26:00 [DEBUG] stderr: 41e57d38-b4f7-4e46-9c38-13873d338b86-vagrant-ssh
 2023-06-21 13:26:00 [DEBUG] Exit status: 0
 2023-06-21 13:26:01 [DEBUG] Re-using SSH connection.
@@ -25628,7 +25686,7 @@ grep -w "127.0.${i}.1" /etc/hosts || {
 2023-06-21 13:26:05 [DEBUG] Checking in: centos
 2023-06-21 13:26:05 [DEBUG] Checking in: redhat
 2023-06-21 13:26:05 [DEBUG] Found cap: configure_networks in redhat
-2023-06-21 13:26:05 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: w2-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.1.1", :ip=>"192.168.1.102", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
+2023-06-21 13:26:05 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: w2-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.56.1", :ip=>"192.168.56.102", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
 2023-06-21 13:26:05 [DEBUG] Checking whether SSH is ready...
 2023-06-21 13:26:05 [DEBUG] Re-using SSH connection.
 2023-06-21 13:26:05 [ INFO] SSH is ready!
@@ -27867,14 +27925,22 @@ mv -f '/tmp/vagrant-network-entry-eth1-1687321566-0' '/etc/sysconfig/network-scr
 2023-06-21 13:28:21 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:28:21 [ INFO] Command not in installer, restoring original environment...
 2023-06-21 13:28:21 [DEBUG] Selecting on IO
-2023-06-21 13:28:22 [ INFO] info: [K
-[K2023-06-21 13:28:22 [ INFO] info: Progress: 30%
-Progress: 30%2023-06-21 13:28:24 [ INFO] info: [K
-[K2023-06-21 13:28:24 [ INFO] info: Progress: 50%
-Progress: 50%2023-06-21 13:28:25 [ INFO] info: [K
-[K2023-06-21 13:28:25 [ INFO] info: Progress: 70%
-Progress: 70%2023-06-21 13:28:27 [ INFO] info: [K
-[K2023-06-21 13:28:27 [ INFO] info: Progress: 90%
+2023-06-21 13:28:22 [ INFO] info: 
+[K
+
+[K2023-06-21 13:28:22 [ INFO] info: Progress: 30%
+Progress: 30%2023-06-21 13:28:24 [ INFO] info: 
+[K
+
+[K2023-06-21 13:28:24 [ INFO] info: Progress: 50%
+Progress: 50%2023-06-21 13:28:25 [ INFO] info: 
+[K
+
+[K2023-06-21 13:28:25 [ INFO] info: Progress: 70%
+Progress: 70%2023-06-21 13:28:27 [ INFO] info: 
+[K
+
+[K2023-06-21 13:28:27 [ INFO] info: Progress: 90%
 Progress: 90%2023-06-21 13:28:28 [DEBUG] Waiting for process to exit. Remaining to timeout: 31993
 2023-06-21 13:28:28 [DEBUG] Exit status: 0
 2023-06-21 13:28:28 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "vms"]
@@ -27905,8 +27971,10 @@ Progress: 90%2023-06-21 13:28:28 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:28:29 [DEBUG] Selecting on IO
 2023-06-21 13:28:29 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:28:29 [DEBUG] Exit status: 0
-2023-06-21 13:28:29 [ INFO] info: [K
-[K2023-06-21 13:28:29 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010b9b3f28>
+2023-06-21 13:28:29 [ INFO] info: 
+[K
+
+[K2023-06-21 13:28:29 [ INFO] Calling IN action: #<VagrantPlugins::ProviderVirtualBox::Action::DiscardState:0x000000010b9b3f28>
 2023-06-21 13:28:29 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "showvminfo", "8e9161b9-6228-4cc3-a63f-1ce9562151d3", "--machinereadable"]
 2023-06-21 13:28:29 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:28:29 [ INFO] Command not in installer, restoring original environment...
@@ -28462,8 +28530,8 @@ Progress: 90%2023-06-21 13:28:28 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:28:35 [DEBUG]   - [1, "ssh", 60102, 22, ""]
 2023-06-21 13:28:35 [DEBUG] read_forward_ports: uuid=8e9161b9-6228-4cc3-a63f-1ce9562151d3 active_only=false
 2023-06-21 13:28:35 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "showvminfo", "8e9161b9-6228-4cc3-a63f-1ce9562151d3", "--machinereadable"]
-2023-06-21 13:28:35 [DEBUG] Command not in installer, not touching env vars.
-2023-06-21 13:28:35 [ INFO] Command not in installer, restoring original environment...
+2023-06-21 13:28:35 [DEBUG] Command not in installer, not touching env vars.192.168.56.10
+2023-06-21 13:28:35 [ INFO] Command not in installer, restoring origi192.168.56.10ent...
 2023-06-21 13:28:35 [DEBUG] Selecting on IO
 2023-06-21 13:28:35 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:28:35 [DEBUG] Exit status: 0
@@ -28530,8 +28598,8 @@ Progress: 90%2023-06-21 13:28:28 [DEBUG] Waiting for process to exit. Remaining 
 2023-06-21 13:28:35 [DEBUG] Selecting on IO
 2023-06-21 13:28:35 [DEBUG] Waiting for process to exit. Remaining to timeout: 32000
 2023-06-21 13:28:35 [DEBUG] Exit status: 0
-2023-06-21 13:28:35 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.1.1", :auto_config=>true, :ip=>"192.168.1.103", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
-2023-06-21 13:28:35 [ INFO] Searching for matching hostonly network: 192.168.1.103
+2023-06-21 13:28:35 [DEBUG] Normalized configuration: {:adapter_ip=>"192.168.56.1", :auto_config=>true, :ip=>"192.168.56.103", :mac=>nil, :name=>nil, :netmask=>"255.255.255.0", :nic_type=>nil, :type=>:static, :adapter=>2}
+2023-06-21 13:28:35 [ INFO] Searching for matching hostonly network: 192.168.56.103
 2023-06-21 13:28:35 [ INFO] Starting process: ["/usr/local/bin/VBoxManage", "list", "hostonlyifs"]
 2023-06-21 13:28:35 [DEBUG] Command not in installer, not touching env vars.
 2023-06-21 13:28:35 [ INFO] Command not in installer, restoring original environment...
@@ -33704,7 +33772,7 @@ VirtualBox Version: 6.1
 2023-06-21 13:29:21 [DEBUG] Re-using SSH connection.
 2023-06-21 13:29:21 [ INFO] Execute: # Update sysconfig
 if [ -f /etc/sysconfig/network ]; then
-  sed -i 's/\(HOSTNAME=\).*/\1w3-k8s/' /etc/sysconfig/network
+  sed -i 's/\(HOSTNAME=\).*/\1w3-k8s/' /etc/sysconfig/network192.168.56.10
 fi
 # Update DNS
 find /etc/sysconfig/network-scripts -maxdepth 1 -type f -name 'ifcfg-*' | xargs -r sed -i 's/\(DHCP_HOSTNAME=\).*/\1"w3-k8s"/'
@@ -33772,7 +33840,7 @@ grep -w "127.0.${i}.1" /etc/hosts || {
 2023-06-21 13:29:23 [DEBUG] Checking in: centos
 2023-06-21 13:29:23 [DEBUG] Checking in: redhat
 2023-06-21 13:29:23 [DEBUG] Found cap: configure_networks in redhat
-2023-06-21 13:29:23 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: w3-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.1.1", :ip=>"192.168.1.103", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
+2023-06-21 13:29:23 [ INFO] Execute capability: configure_networks [#<Vagrant::Machine: w3-k8s-1.24.9 (VagrantPlugins::ProviderVirtualBox::Provider)>, [{:type=>:static, :adapter_ip=>"192.168.56.1", :ip=>"192.168.56.103", :netmask=>"255.255.255.0", :auto_config=>true, :interface=>1}]] (centos)
 2023-06-21 13:29:23 [DEBUG] Checking whether SSH is ready...
 2023-06-21 13:29:23 [DEBUG] Re-using SSH connection.
 2023-06-21 13:29:23 [ INFO] SSH is ready!
